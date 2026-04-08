@@ -1,0 +1,86 @@
+The Great Gatsby,F. Scott Fitzgerald,1925
+To Kill a Mockingbird,Harper Lee,1960
+Pride and Prejudice,Jane Austen,1813
+The Catcher in the Rye,J.D. Salinger,1951
+One Hundred Years of Solitude,Gabriel Garcia Marquez,1967
+Brave New World,Aldous Huxley,1932
+The Lord of the Rings,J.R.R. Tolkien,1954
+The Hobbit,J.R.R. Tolkien,1937
+Harry Potter and the Sorcerer's Stone,J.K. Rowling,1997
+The Da Vinci Code,Dan Brown,2003
+The Alchemist,Paulo Coelho,1988
+The Hunger Games,Suzanne Collins,2008
+The Shining,Stephen King,1977
+The Chronicles of Narnia,C.S. Lewis,1950
+The Little Prince,Antoine de Saint-Exupery,1943
+Animal Farm,George Orwell,1945
+The Kite Runner,Khaled Hosseini,2003
+Gone with the Wind,Margaret Mitchell,1936
+The Girl with the Dragon Tattoo,Stieg Larsson,2005
+The Fault in Our Stars,John Green,2012
+Moby-Dick,Herman Melville,1851
+Lord of the Flies,William Golding,1954
+The Grapes of Wrath,John Steinbeck,1939
+Alice's Adventures in Wonderland,Lewis Carroll,1865
+The Odyssey,Homer,-800
+Jane Eyre,Charlotte Bronte,1847
+Wuthering Heights,Emily Bronte,1847
+Dracula,Bram Stoker,1897
+Frankenstein,Mary Shelley,1818
+A Tale of Two Cities,Charles Dickens,1859
+The Picture of Dorian Gray,Oscar Wilde,1890
+The Great Expectations,Charles Dickens,1860
+The Adventures of Tom Sawyer,Mark Twain,1876
+A Clockwork Orange,Anthony Burgess,1962
+The War of the Worlds,H.G. Wells,1898
+The Scarlet Letter,Nathaniel Hawthorne,1850
+The Count of Monte Cristo,Alexandre Dumas,1844
+Crime and Punishment,Fyodor Dostoevsky,1866
+Don Quixote,Miguel de Cervantes,1605
+Anna Karenina,Leo Tolstoy,1877
+The Divine Comedy,Dante Alighieri,1320
+Les Miserables,Victor Hugo,1862
+War and Peace,Leo Tolstoy,1869
+Pippi Longstocking,Astrid Lindgren,1945
+The Name of the Rose,Umberto Eco,1980
+The Outsiders,S.E. Hinton,1967
+The Call of the Wild,Jack London,1903
+The Road,Cormac McCarthy,2006
+Ulysses,James Joyce,1922
+A Midsummer Night's Dream,William Shakespeare,1595
+The Old Man and the Sea,Ernest Hemingway,1952
+The Adventures of Sherlock Holmes,Arthur Conan Doyle,1892
+The Sun Also Rises,Ernest Hemingway,1926
+The Sound and the Fury,William Faulkner,1929
+Heart of Darkness,Joseph Conrad,1899
+Fahrenheit 451,Ray Bradbury,1953
+The Metamorphosis,Franz Kafka,1915
+The Brothers Karamazov,Fyodor Dostoevsky,1880
+The Hobbit,J.R.R. Tolkien,1937
+The Handmaid's Tale,Margaret Atwood,1985
+The Jungle,Upton Sinclair,1906
+The Wind in the Willows,Kenneth Grahame,1908
+Little Women,Louisa May Alcott,1868
+The Grapes of Wrath,John Steinbeck,1939
+For Whom the Bell Tolls,Ernest Hemingway,1940
+Watership Down,Richard Adams,1972
+Lord of the Flies,William Golding,1954
+The Wonderful Wizard of Oz,L. Frank Baum,1900
+The Stranger,Albert Camus,1942
+The Color Purple,Alice Walker,1982
+Tess of the d'Urbervilles,Thomas Hardy,1891
+The Raven,Edgar Allan Poe,1845
+Beowulf,Anonymous,8th-11th century
+The Hound of the Baskervilles,Arthur Conan Doyle,1902
+The Secret Garden,Frances Hodgson Burnett,1911
+Gulliver's Travels,Jonathan Swift,1726
+Treasure Island,Robert Louis Stevenson,1882
+Catch-22,Joseph Heller,1961
+Of Mice and Men,John Steinbeck,1937
+A Tale of Two Cities,Charles Dickens,1859
+The Hobbit,J.R.R. Tolkien,1937
+The Lord of the Rings,J.R.R. Tolkien,1954
+The Catcher in the Rye,J.D. Salinger,1951
+Harry Potter and the Sorcerer's Stone,J.K. Rowling,1997
+Pride and Prejudice,Jane Austen,1813
+The Great Gatsby,F. Scott Fitzgerald,1925
